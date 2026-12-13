@@ -1,0 +1,9 @@
+# Normalize text files; Windows scripts keep CRLF (cmd.exe misreads labels and goto in LF batch files)
+* text=auto
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.iss text eol=crlf
+
+# Binary assets
+*.ico binary
+*.png binary

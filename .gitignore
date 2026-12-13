@@ -1,0 +1,64 @@
+# AURA AUDIO: Python / PySide6 desktop app, built for Windows with PyInstaller + Inno Setup
+
+# --- Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# --- Python bytecode and tool caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# --- Build output: build.bat (PyInstaller) and installer.iss (Inno Setup) recreate these.
+#     Output\AuraAudio_Setup.exe is published as a GitHub Release asset, not committed.
+build/
+dist/
+Output/
+*.spec
+
+# --- Internal developer notes (not published)
+HANDOVER.md
+
+# --- Runtime data, logs and secrets (the app keeps its own in %APPDATA% and %LOCALAPPDATA%)
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+*.log
+.env
+.env.*
+!.env.example
+
+# --- Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*~
+.claude/settings.local.json
+
+# --- Windows
+Thumbs.db
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# --- Always tracked: the brand assets, build scripts and dependency list.  No rule above
+#     matches them; the exceptions make sure none ever will.
+!app.ico
+!app_logo.png
+!build.bat
+!installer.iss
+!requirements.txt
+!version_info.txt
+!*.py

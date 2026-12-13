@@ -1,0 +1,10 @@
+# AURA AUDIO runtime + build dependencies (Python 3.11 - 3.13, Windows x64 wheels available for all)
+PySide6>=6.8.0,<7.0
+mutagen>=1.47.0,<2.0
+requests>=2.32.0,<3.0
+numpy>=2.1.0,<3.0
+scipy>=1.14.1,<2.0            # only its IIR filter (dsp.py); build.bat packs two small files of it
+av>=13.1.0,<17.0
+sounddevice>=0.5.1,<1.0
+Pillow>=11.0.0,<13.0          # covers (cover_art.py), their palette (color_engine.py), app.ico
+pyinstaller>=6.11.0,<7.0
