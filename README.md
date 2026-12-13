@@ -6,7 +6,7 @@
 
 **A dark-mode audiophile music player for Windows**
 
-Gapless 32-bit float playback · Studio Pro 11-band EQ · synced lyrics · Subsonic & internet radio
+For 64-bit Windows · gapless playback with 32-bit floating-point audio · Studio Pro 11-band EQ · synced lyrics · Subsonic & internet radio
 
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20x64-0B0E14?style=flat-square)
 ![Python](https://img.shields.io/badge/python-3.11%20%E2%80%93%203.13-3B82F6?style=flat-square)
